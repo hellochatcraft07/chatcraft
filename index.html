@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatCraft | Website Chatbot Installation for Small Businesses</title>
+  <meta name="description" content="ChatCraft installs and configures website chatbots for salons, dental clinics, cafés, online shops and local service businesses, so common customer questions get answered.">
+  <meta name="theme-color" content="#f3f0fd">
+
+  <!-- Social sharing preview. After you publish, replace YOUR-USERNAME in the two URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ChatCraft | Smarter Conversations. Better Customer Experiences.">
+  <meta property="og:description" content="Website chatbot installation and customer support automation for small businesses.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/chatcraft/">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/chatcraft/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icons and logo mark, defined once and reused below -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="logo-mark" viewBox="0 0 32 32">
+      <path fill="#4b3a9e" d="M16 2C8.3 2 2 8.3 2 16v11a3 3 0 0 0 3 3h11c7.700 0 14-6.3 14-14S23.700 2 16 2Z"/>
+      <path fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" d="M20.5 12.2a6 6 0 1 0 0 7.6"/>
+    </symbol>
+    <symbol id="i-install" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M12 12v5m-2.500-2.500L12 17l2.500-2.500"/></symbol>
+    <symbol id="i-faq" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-9 9H4v-9a8.5 9 0 0 1 17 0Z"/><path d="M9.8 9.600a2.300 2.300 0 1 1 3.300 2.100c-.8.400-1.100.9-1.100 1.800M12 16.5v.1"/></symbol>
+    <symbol id="i-auto" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9m0-5v5h-5M20 12a8 8 0 0 1-14 5.3L4 15m0 5v-5h5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18m-13 5 2.500 2.500L15.500 13"/></symbol>
+    <symbol id="i-widget" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M18 14.500a3.500 3.500 0 0 1-3.500 3.500H11v-3.500a3.500 3.500 0 0 1 7 0Z"/><path d="M7 7.500h7M7 11h3"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="logo" href="#home"><svg width="34" height="34" aria-hidden="true"><use href="#logo-mark"/></svg>ChatCraft</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small" href="#contact">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Make Every Customer Conversation Count.</h1>
+          <p class="lead">Helping small businesses create better customer experiences through website chatbots and smarter customer support automation.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#services">Explore Our Services</a>
+            <a class="btn btn-secondary" href="#contact">Let's Talk</a>
+          </div>
+          <p class="tagline">Smarter Conversations. Better Customer Experiences.</p>
+        </div>
+
+        <!-- ILLUSTRATION ONLY: scripted example conversations, not a working chatbot.
+             The text for each business type lives in js/main.js. -->
+        <figure class="demo">
+          <div class="demo-tabs" role="tablist" aria-label="Choose a business type">
+            <button type="button" role="tab" id="tab-salon" aria-selected="true" aria-controls="demo-panel" data-demo="salon">Salon</button>
+            <button type="button" role="tab" id="tab-dental" aria-selected="false" aria-controls="demo-panel" data-demo="dental" tabindex="-1">Dental</button>
+            <button type="button" role="tab" id="tab-cafe" aria-selected="false" aria-controls="demo-panel" data-demo="cafe" tabindex="-1">Café</button>
+            <button type="button" role="tab" id="tab-shop" aria-selected="false" aria-controls="demo-panel" data-demo="shop" tabindex="-1">Online shop</button>
+            <button type="button" role="tab" id="tab-local" aria-selected="false" aria-controls="demo-panel" data-demo="local" tabindex="-1">Local service</button>
+          </div>
+
+          <div class="chat" id="demo-panel" role="tabpanel" aria-labelledby="tab-salon">
+            <div class="chat-head">
+              <svg width="30" height="30" aria-hidden="true"><use href="#logo-mark"/></svg>
+              <p><strong data-field="business">Your salon</strong><span>Example conversation</span></p>
+            </div>
+            <div class="chat-body">
+              <p class="msg msg-visitor" data-field="q1">Hi! Do you take walk-ins on Saturdays?</p>
+              <p class="msg msg-bot" data-field="a1">We do when a stylist is free. Booking ahead is the safest way to get your time. Would you like to send a request?</p>
+              <p class="msg msg-visitor" data-field="q2">Yes, a haircut around 2 pm.</p>
+              <p class="msg msg-bot" data-field="a2">Got it. I'll pass this to the team, and they will confirm with you.</p>
+            </div>
+            <dl class="handoff">
+              <div><dt>Sent to your team</dt><dd data-field="summary">Haircut request, Saturday about 2 pm</dd></div>
+              <div><dt>Next step</dt><dd data-field="next">Staff confirms the booking</dd></div>
+            </dl>
+          </div>
+          <figcaption>An illustration of how a configured chatbot could respond. It is not a live assistant.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Services</h2>
+          <p>Pick one or combine them. We start with the questions your customers already ask.</p>
+        </header>
+        <ul class="services">
+          <li class="card card-wide tint-lilac">
+            <svg class="icon" aria-hidden="true"><use href="#i-install"/></svg>
+            <h3>Website Chatbot Installation</h3>
+            <p>We set up a chat assistant and add it to your website, so visitors can ask a question without hunting through pages or waiting on hold.</p>
+          </li>
+          <li class="card card-wide tint-sky">
+            <svg class="icon" aria-hidden="true"><use href="#i-faq"/></svg>
+            <h3>FAQ Chatbot Configuration</h3>
+            <p>Your hours, prices, location and policies become clear answers the chatbot can give. You review the wording before it goes live.</p>
+          </li>
+          <li class="card tint-plain">
+            <svg class="icon" aria-hidden="true"><use href="#i-auto"/></svg>
+            <h3>AI Customer Support Automation</h3>
+            <p>An AI assistant handles routine questions using information you provide, and points people to you when they need a real person.</p>
+          </li>
+          <li class="card tint-plain">
+            <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+            <h3>Appointment Inquiry Automation</h3>
+            <p>The chatbot collects the service, preferred day and contact details, so you can follow up and confirm the booking.</p>
+          </li>
+          <li class="card tint-plain">
+            <svg class="icon" aria-hidden="true"><use href="#i-widget"/></svg>
+            <h3>Website Chat Widget Integration</h3>
+            <p>Already use a chat tool such as Tidio or Chatbase? We add its chat button to your site and check it on phones and computers.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="how" class="section section-sky">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>How It Works</h2>
+          <p>Four steps from your first message to a chatbot on your website.</p>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Understand the Business</h3>
+            <p>We talk about your services, your customers and the questions you answer again and again.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Configure the Chatbot</h3>
+            <p>We write the answers, set the tone and decide when a conversation should come to you.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Install on the Website</h3>
+            <p>We add the chat widget to your site and match its colors to your brand where the tool allows.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">4</span>
+            <h3>Test and Launch</h3>
+            <p>We try real questions on desktop and mobile, fix weak answers with you, then switch it on.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap about">
+        <div>
+          <h2>About ChatCraft</h2>
+          <p class="lead">ChatCraft is a small digital service business with a practical goal: help small businesses save time, reply to customer inquiries more efficiently and give people a better experience online.</p>
+          <p>If your phone rings while your hands are full, or messages pile up after closing, a well set up chatbot can take care of the simple questions and collect the details for the rest.</p>
+          <p class="audience-intro">Made for businesses like these:</p>
+          <ul class="audience">
+            <li>Beauty salons</li>
+            <li>Dental clinics</li>
+            <li>Restaurants and cafés</li>
+            <li>Small online shops</li>
+            <li>Local service businesses</li>
+          </ul>
+        </div>
+        <div class="principles">
+          <h3>How we like to work</h3>
+          <dl>
+            <div><dt>Plain language</dt><dd>You should understand what your chatbot does and why.</dd></div>
+            <div><dt>A person stays reachable</dt><dd>Customers get a clear way to contact you when the chatbot can't help.</dd></div>
+            <div><dt>Honest limits</dt><dd>A chatbot can get things wrong. We test it and tell you what it shouldn't handle, such as medical advice.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-lilac">
+      <div class="wrap contact">
+        <div>
+          <h2>Let's talk about your website</h2>
+          <p class="lead">Tell us what your business does and what customers ask most often.</p>
+          <p class="email-line">Email us at<br><a id="business-email" href="mailto:hello.chatcraft@gmail.com">hello.chatcraft@gmail.com</a></p>
+        </div>
+
+        <!-- This form has no backend. It prepares an email in the visitor's own email app.
+             See README.md to connect a form service instead. -->
+        <form id="inquiry-form" class="form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="error" id="email-error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="business">Type of business</label>
+            <select id="business" name="business">
+              <option>Beauty salon</option>
+              <option>Dental clinic</option>
+              <option>Restaurant or café</option>
+              <option>Online shop</option>
+              <option>Local service business</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">What would you like help with?</label>
+            <textarea id="message" name="message" rows="4" maxlength="1200" required aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit" disabled>Prepare inquiry email</button>
+          <p class="form-note">This opens a draft in your email app. Nothing is sent until you press send there.</p>
+          <div class="form-status" id="form-status" role="status" hidden>
+            <p>Your draft is ready. If your email app didn't open, copy the message and send it to the address shown on this page.</p>
+            <button class="btn btn-secondary btn-small" type="button" id="copy-message">Copy message</button>
+          </div>
+          <noscript><p class="form-note">The form needs JavaScript. Please email us directly instead.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="#home"><svg width="34" height="34" aria-hidden="true"><use href="#logo-mark"/></svg>ChatCraft</a>
+        <p>Website chatbot installation and AI customer support automation for small businesses.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">&copy; <span id="year">2027</span> ChatCraft. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CHATBOT EMBED: paste your Tidio or Chatbase snippet below this comment.
+       Use only one. See "Adding a chatbot" in README.md.
+       ===================================================================== -->
+
+</body>
+</html>
